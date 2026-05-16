@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+markdown
+beautifulsoup4
+langchain
+langchain-huggingface
+langchain-community
+chromadb
+sentence-transformers
+pydantic
+google-genai
